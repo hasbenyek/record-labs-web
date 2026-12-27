@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CheckIcon, CopyIcon } from "./Icons";
+import { CheckIcon, CopyIcon, DownloadIcon } from "./Icons";
 import { useLanguage } from "./LanguageProvider";
 
 interface CopyCommandRowProps {
@@ -70,9 +70,12 @@ export function CopyCommandRow({
             href={downloadUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[44px] items-center rounded-[6px] border border-hairline bg-elevated px-3 text-xs font-medium text-ink transition-colors hover:bg-[#272B35] sm:min-h-[36px]"
+            aria-label={`Download ${downloadText} (${label})`}
+            title={`Download ${downloadText}`}
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[6px] border border-hairline bg-elevated px-3 text-xs font-medium text-ink transition-colors hover:bg-[#272B35] sm:min-h-[36px]"
           >
-            {downloadText}
+            <DownloadIcon className="h-3.5 w-3.5 shrink-0" />
+            <span>{downloadText}</span>
           </a>
         )}
         <button
