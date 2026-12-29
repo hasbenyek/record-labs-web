@@ -202,11 +202,11 @@ function classifyAsset(name: string, repo: "desktop" | "android"): ArchiveAssetC
 
 export function getFallbackReleases(): ReleaseBundle {
   const desktopBase = `https://github.com/${DESKTOP_REPO}/releases/download/v3.0.0`;
-  const androidBase = `https://github.com/${ANDROID_REPO}/releases/download/v3.0.0`;
+  const androidBase = `https://github.com/${ANDROID_REPO}/releases/download/v3.0.1`;
 
   return {
     source: "fallback",
-    fetchedAt: "2026-12-27T00:00:00.000Z",
+    fetchedAt: "2026-12-29T07:19:33.000Z",
     windows: {
       version: "v3.0.0",
       publishedAt: "2026-12-27T00:00:00Z",
@@ -298,20 +298,20 @@ export function getFallbackReleases(): ReleaseBundle {
       },
     },
     android: {
-      version: "v3.0.0",
-      publishedAt: "2026-12-27T00:00:00Z",
-      releaseUrl: `https://github.com/${ANDROID_REPO}/releases/tag/v3.0.0`,
+      version: "v3.0.1",
+      publishedAt: "2026-12-29T07:19:33Z",
+      releaseUrl: `https://github.com/${ANDROID_REPO}/releases/tag/v3.0.1`,
       apk: {
-        name: "Record-Labs-3.0.0.apk",
-        sizeBytes: 24536678,
+        name: "Record-Labs-3.0.1.apk",
+        sizeBytes: 24527880,
         sizeLabel: "23.4 MB",
-        url: `${androidBase}/Record-Labs-3.0.0.apk`,
+        url: `${androidBase}/Record-Labs-3.0.1.apk`,
       },
       checksumAsset: {
-        name: "Record-Labs-3.0.0.apk.sha256",
-        sizeBytes: 90,
+        name: "Record-Labs-3.0.1.apk.sha256",
+        sizeBytes: 88,
         sizeLabel: "SHA-256",
-        url: `${androidBase}/Record-Labs-3.0.0.apk.sha256`,
+        url: `${androidBase}/Record-Labs-3.0.1.apk.sha256`,
       },
     },
     changelog: [
@@ -330,17 +330,18 @@ export function getFallbackReleases(): ReleaseBundle {
         url: `https://github.com/${DESKTOP_REPO}/releases/tag/v3.0.0`,
       },
       {
-        id: "android-v3.0.0",
+        id: "android-v3.0.1",
         platform: "android",
-        version: "v3.0.0",
-        publishedAt: "2026-12-27T00:00:00Z",
+        version: "v3.0.1",
+        publishedAt: "2026-12-29T07:19:33Z",
         summary:
-          "Signed Record-Labs-3.0.0.apk with SHA-256 checksum verification.",
+          "Signed Record-Labs-3.0.1.apk with KMP upgrade, Samsung lyrics rendering, and background media control fixes.",
         highlights: [
-          "Verified release signature with companion .sha256 digest",
-          "In-app release checks from GitHub Releases",
+          "Seamless in-place upgrade from KMP (2.0.5) to Pure Rust (3.0.1)",
+          "Fixed lyrics and cover art texture-atlas corruption on Samsung and OpenGL ES devices",
+          "Fixed background Play/Pause, Next, and Previous notification controls",
         ],
-        url: `https://github.com/${ANDROID_REPO}/releases/tag/v3.0.0`,
+        url: `https://github.com/${ANDROID_REPO}/releases/tag/v3.0.1`,
       },
     ],
   };
