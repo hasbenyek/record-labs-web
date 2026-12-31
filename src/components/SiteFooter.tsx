@@ -65,6 +65,18 @@ export function SiteFooter() {
           >
             {t.footer.listenServer}
           </a>
+          <Link
+            href="/privacy"
+            className="min-h-[44px] inline-flex items-center text-muted transition-colors hover:text-ink md:min-h-0"
+          >
+            Privacy Policy
+          </Link>
+          <Link
+            href="/terms"
+            className="min-h-[44px] inline-flex items-center text-muted transition-colors hover:text-ink md:min-h-0"
+          >
+            Terms
+          </Link>
           <button
             type="button"
             onClick={toggleLang}

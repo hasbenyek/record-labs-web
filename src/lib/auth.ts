@@ -11,7 +11,7 @@ const googleClientId = process.env.GOOGLE_CLIENT_ID?.trim() ?? "";
 const googleClientSecret = process.env.GOOGLE_CLIENT_SECRET?.trim() ?? "";
 export const googleOAuthEnabled = Boolean(googleClientId && googleClientSecret);
 
-export const DEFAULT_PROD_AUTH_URL = "https://record-labs-web.vercel.app";
+export const DEFAULT_PROD_AUTH_URL = "https://recordlab.cv";
 
 const resolvedBaseUrl =
   process.env.BETTER_AUTH_URL?.trim() ||
@@ -29,7 +29,7 @@ const trustedOrigins = Array.from(
     [
       "http://localhost:3000",
       "http://127.0.0.1:3000",
-      DEFAULT_PROD_AUTH_URL,
+      "https://record-labs-web.vercel.app",
       "https://recordlab.cv",
       "https://www.recordlab.cv",
       resolvedBaseUrl,
