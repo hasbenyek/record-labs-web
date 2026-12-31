@@ -55,6 +55,9 @@ export const metadata: Metadata = {
     description:
       "Minimalist, modern, lightweight music player built in Rust for Windows, macOS, Linux, and Android. iOS coming soon.",
   },
+  verification: {
+    google: "3K22AO2mUvls8f-V8VxW2ANDpHWUiBiSSTQmv6K8j9Y",
+  },
 };
 
 export default function RootLayout({
